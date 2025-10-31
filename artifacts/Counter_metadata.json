@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "profile",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "job",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "salary",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"MyContract.sol": "Counter"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"MyContract.sol": {
+			"keccak256": "0x9ccec0cffd45a5127372b0fc92f82625521b1877a8e51e5fc5e9586492e94794",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0ed1ce7e4f6e09fcc38a174c4e0ed7320a8a68d37f941fdcebd32948d1f46e09",
+				"dweb:/ipfs/QmezVWq9V3NDywbrus6SZhTN9CeddTTKqT9RY9hfQJBSLY"
+			]
+		}
+	},
+	"version": 1
+}
